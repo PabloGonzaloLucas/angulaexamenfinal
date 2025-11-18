@@ -1,0 +1,19 @@
+ <div class="container mt-5">
+    <div class="row mt-5">
+      <h1>Compras del usuario </h1>
+      @for(pedido of pedidos; track pedido){
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body text-center">
+              <div class="display-1 text-primary mb-3">
+                <i class="bi"></i>
+              </div>
+              <h5 class="card-title">Id del cubo: {{pedido.idCubo}}</h5>
+              <p class="card-text text-muted" >Id del pedido: {{ pedido.idPedido}}</p>
+              <p class="card-text text-muted" >Fecha del pedido: {{ pedido.fechaPedido}}</p>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>

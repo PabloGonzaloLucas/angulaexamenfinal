@@ -1,0 +1,23 @@
+  <div class="container mt-5">
+    <div class="row mt-5">
+      <h1>Cubos de {{marca}}</h1>
+      @for(cubo of cubos; track cubo){
+        <div class="col-md-4 mb-4">
+          <div class="card border-0 shadow-sm h-100">
+            <div class="card-body text-center">
+              <div class="display-1 text-primary mb-3">
+                <i class="bi"></i>
+              </div>
+              <img [src]="cubo.imagen" [alt]="cubo.nombre" style="width: 250px; height: 250px">
+              <h5 class="card-title">{{cubo.nombre}}</h5>
+              <p class="card-text text-muted" >{{cubo.marca}}</p>
+              <p class="card-text text-muted" >{{cubo.precio}}€</p>
+              @if(hasToken){
+                <button class="btn btn-info" (click)="comprarCubo(cubo.idCubo)">Comprar</button>
+              }
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
